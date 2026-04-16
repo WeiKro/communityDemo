@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.community.mapper.UserMapper">
+
+    <!-- 
+        这个文件用于编写自定义SQL
+        MyBatis-Plus已经提供了基础的CRUD操作，不需要在这里编写
+        只有需要复杂查询或自定义SQL时才在这里编写
+    -->
+
+    <!-- 示例：自定义查询用户 -->
+    <!--
+    <select id="selectByUsername" resultType="com.community.entity.User">
+        SELECT * FROM user WHERE username = #{username}
+    </select>
+    -->
+
+</mapper>
+
+
+
+
+
